@@ -1,4 +1,4 @@
-﻿{
+{
   "name": "panaderia-app",
   "private": true,
   "version": "1.0.0",
@@ -24,4 +24,5 @@
     "vite": "^5.0.12"
   }
 }
+
 
