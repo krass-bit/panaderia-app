@@ -1,5 +1,5 @@
 ﻿{
-  "name": "panaderia-facil-ai",
+  "name": "panaderia-app",
   "private": true,
   "version": "1.0.0",
   "type": "module",
@@ -24,3 +24,4 @@
     "vite": "^5.0.12"
   }
 }
+
